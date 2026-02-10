@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Local editor / tooling
+docs/.vscode/
+
+# Large source data files (download separately)
+
